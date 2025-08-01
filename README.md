@@ -25,16 +25,16 @@
 - npm или yarn
 
 ### Установка
-```bash```
+```bash
 # Клонировать репозиторий
 git clone https://github.com/IvanU45/Qskills.git
 cd Qskills
-```bash```
+```
 
 # Установить зависимости
 Зависимости установятся автоматически при запуские проекта
 
 # Запустить проект
-```bash```
+```bash
 npm run start:dev
-```bash```
+```
