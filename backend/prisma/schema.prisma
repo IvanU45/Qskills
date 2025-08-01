@@ -1,0 +1,33 @@
+generator client {
+  provider = "prisma-client-js"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Vacancies {
+  id          Int       @id @default(autoincrement())
+  name        String
+  description String
+  results     Results[]
+}
+
+model Results {
+  id        Int       @id @default(autoincrement())
+  userId    Int
+  vacancyId Int
+  result    Json
+  date      DateTime  @default(now())
+  vacancy   Vacancies @relation(fields: [vacancyId], references: [id])
+}
+
+model User {
+  id        Int      @id @default(autoincrement())
+  email     String   @unique
+  password  String
+  name      String   @unique
+  createdAt DateTime @default(now())
+}
