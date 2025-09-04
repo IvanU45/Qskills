@@ -30,6 +30,7 @@
     "@prisma/client": "^6.11.1",
     "argon2": "^0.43.1",
     "cookie-parser": "^1.4.7",
+    "package.json": "^2.0.1",
     "passport": "^0.7.0",
     "passport-jwt": "^4.0.1",
     "reflect-metadata": "^0.2.2",

@@ -22,7 +22,7 @@
 ### Предварительные требования
 - Node.js >= 16.x
 - PostgreSQL >= 12
-- npm или yarn
+- yarn
 
 ### Установка
 ```bash
@@ -32,9 +32,11 @@ cd Qskills
 ```
 
 # Установить зависимости
-Зависимости установятся автоматически при запуские проекта
+```bash
+yarn run install:all
+```
 
 # Запустить проект
 ```bash
-npm run start:dev
+yarn run start:dev
 ```
